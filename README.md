@@ -6,9 +6,8 @@
 
 Here are some ideas to get you started:
 - 🏫 I recently graduated from faculty of Engineering computers department
-- 🔭 I’m currently working on enhancing my knowledge in Backend development
-- 🌱 I’m currently learning Django, Postgresql, Odoo 
-- 💬 Ask me about What ever you want
+- 🔭 I’m working on enhancing my knowledge in Backend development
+- 🌱 I’m currently learning Node.js
 
 <br/>
 
