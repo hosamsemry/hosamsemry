@@ -1,6 +1,6 @@
 # Hosam Semry
 
-Backend Developer · Django & Spring Boot · MERN & Next.js
+Software Engineer · Django & Spring Boot · MERN & Next.js
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hosam-semry/)
 
